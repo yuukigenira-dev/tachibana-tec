@@ -12,7 +12,7 @@
     '.prod__meta', '.cat-grid figure', '.sub-head', '.sub-lead', '.message', '.contact-mail', '.spec-note',
     '.footer__grid > *'];
   const REVEAL_FADE = ['.profile', '.form', '.info-box'];
-  const WIPE = ['.card__ph', '.about__ph', '.biz__ph', '.step__ph', '.prod__ph'];
+  const WIPE = ['.exterior', '.card__ph', '.about__ph', '.biz__ph', '.step__ph', '.prod__ph'];
 
   const mqReduce = window.matchMedia('(prefers-reduced-motion: reduce)');
   const off = () => { root.classList.add('motion-off'); };

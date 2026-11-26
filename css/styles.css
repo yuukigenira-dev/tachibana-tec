@@ -338,3 +338,6 @@ a.news-item:hover .news-item__title{color:var(--navy);text-decoration:underline;
 .about--text .eyebrow::before{display:none}
 .about--text .about__text{text-align:left}
 @media (min-width:768px){.about--text .about__text{text-align:center}}
+/* 会社概要：外観写真 */
+.exterior{margin:0 0 clamp(32px,4vw,48px);aspect-ratio:16/10;overflow:hidden;background:var(--bg-soft)}
+.exterior img{width:100%;height:100%;object-fit:cover}
