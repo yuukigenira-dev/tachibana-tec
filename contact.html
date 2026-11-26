@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>お問い合わせ｜株式会社 橘製作所</title>
+<meta name="description" content="株式会社橘製作所へのお問い合わせ。製品、チタン加工、名入れ・ギフトなどのご相談を承ります。">
+<meta name="theme-color" content="#36506b">
+<meta property="og:type" content="article">
+<meta property="og:title" content="お問い合わせ｜株式会社 橘製作所">
+<meta property="og:description" content="株式会社橘製作所へのお問い合わせ。製品、チタン加工、名入れ・ギフトなどのご相談を承ります。">
+<meta property="og:image" content="images/fv-1440.jpg">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&family=Noto+Serif+JP:wght@500;600&display=swap">
+<link rel="stylesheet" href="css/styles.css?v=1">
+<link rel="stylesheet" href="css/motion.css?v=1">
+</head>
+<body>
+<a class="skip" href="#main">本文へスキップ</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <img class="brand__mark" src="images/logo-mark.svg" width="51" height="40" alt="">
+      <span class="brand__name">橘製作所</span>
+    </a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="gnav" aria-label="メニューを開く">
+      <span class="menu-btn__bar" aria-hidden="true"></span><span class="menu-btn__bar" aria-hidden="true"></span><span class="menu-btn__bar" aria-hidden="true"></span>
+      <span class="menu-btn__label" aria-hidden="true">MENU</span>
+    </button>
+    <nav class="gnav" id="gnav" aria-label="メインメニュー">
+      <ul class="gnav__list"><li><a href="business.html">事業内容</a></li><li><a href="products.html">製品</a></li><li><a href="company.html">会社概要</a></li><li><a href="news.html">お知らせ</a></li></ul>
+      <a class="gnav__cta" href="contact.html" aria-current="page">お問い合わせ</a>
+    </nav>
+  </div>
+</header>
+<main id="main" tabindex="-1" class="skip-target"><div class="page-hero">
+  <picture>
+    <source type="image/webp" srcset="images/page-hero-800.webp 800w, images/page-hero-1440.webp 1440w, images/page-hero-2880.webp 2880w" sizes="100vw">
+    <img src="images/page-hero-1440.jpg" width="1440" height="300" alt="" fetchpriority="high">
+  </picture>
+  <div class="wrap">
+    <p class="page-hero__en" lang="en">CONTACT</p>
+    <h1>お問い合わせ</h1>
+  </div>
+</div>
+<nav class="crumbs" aria-label="パンくずリスト">
+  <div class="wrap"><ol><li><a href="index.html">ホーム</a></li><li aria-current="page">お問い合わせ</li></ol></div>
+</nav>
+
+<section class="sec" aria-labelledby="f-title">
+  <div class="wrap narrow">
+    <div class="sec-head">
+      <span class="eyebrow" lang="en">CONTACT FORM</span>
+      <h2 class="h-sec" id="f-title">お問い合わせフォーム</h2>
+      <p class="lead">製品、チタン加工、名入れ・ギフトについてのお問い合わせは、下記のフォームまたはメールにて承ります。内容を確認のうえ、担当者よりご連絡いたします。</p>
+    </div>
+    <div class="contact-mail"><strong>メールでのお問い合わせ</strong><a href="mailto:ensai@tachibana-tec.co.jp">ensai@tachibana-tec.co.jp</a></div>
+    <!-- 送信先未接続：action を設定し、js/main.js の preventDefault を外すと送信できます -->
+    <form class="form js-contact" action="#" method="post">
+      <div class="field">
+        <label for="f-name">お名前<span class="req">必須</span></label>
+        <input type="text" id="f-name" name="name" autocomplete="name" required aria-describedby="f-name-err">
+        <p class="err" id="f-name-err">お名前を入力してください。</p>
+      </div>
+      <div class="field">
+        <label for="f-email">メールアドレス<span class="req">必須</span></label>
+        <input type="email" id="f-email" name="email" autocomplete="email" inputmode="email" required aria-describedby="f-email-err">
+        <p class="err" id="f-email-err">メールアドレスを正しく入力してください。</p>
+      </div>
+      <div class="field">
+        <label for="f-type">お問い合わせ種別<span class="req">必須</span></label>
+        <select id="f-type" name="type" required aria-describedby="f-type-err">
+          <option value="">選択してください</option>
+          <option>製品について</option>
+          <option>チタン加工のご相談</option>
+          <option>名入れ・ギフトについて</option>
+          <option>店舗について</option>
+          <option>その他</option>
+        </select>
+        <p class="err" id="f-type-err">お問い合わせ種別を選択してください。</p>
+      </div>
+      <div class="field">
+        <label for="f-body">お問い合わせ内容<span class="req">必須</span></label>
+        <textarea id="f-body" name="message" rows="8" required aria-describedby="f-body-err"></textarea>
+        <p class="err" id="f-body-err">お問い合わせ内容を入力してください。</p>
+      </div>
+      <div class="agree">
+        <p>ご入力いただいた個人情報は、お問い合わせへの回答のためにのみ利用します。</p>
+        <label class="check"><input type="checkbox" name="privacy" required aria-describedby="f-agree-err">個人情報の取り扱いに同意する<span class="req">必須</span></label>
+        <p class="err" id="f-agree-err">同意にチェックを入れてください。</p>
+      </div>
+      <div class="btn-row"><button class="btn" type="submit">入力内容を送信する<span class="arr" aria-hidden="true">→</span></button></div>
+    </form>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer__grid">
+      <div>
+        <a class="footer__brand" href="index.html">
+          <img class="brand__mark" src="images/logo-mark.svg" width="56" height="44" alt="" loading="lazy">
+          <span class="brand__name">株式会社 橘製作所</span>
+        </a>
+        <address>〒959-1287 新潟県燕市大関111-1<br>お問い合わせ：<a href="mailto:ensai@tachibana-tec.co.jp">ensai@tachibana-tec.co.jp</a></address>
+        <p class="footer__ext"><a class="link-u" href="https://yuukigenira-dev.github.io/ensai/" target="_blank" rel="noopener">自社ブランド「燕彩」<span aria-hidden="true">↗</span><span class="sr-only">（新しいタブで開きます）</span></a></p>
+      </div>
+      <nav class="footer__nav" aria-label="フッターメニュー"><ul><li><a href="index.html">ホーム</a></li><li><a href="business.html">事業内容</a></li><li><a href="products.html">製品</a></li><li><a href="company.html">会社概要</a></li><li><a href="news.html">お知らせ</a></li><li><a href="contact.html">お問い合わせ</a></li></ul></nav>
+    </div>
+    <p class="copyright"><small>© 2026 株式会社橘製作所</small></p>
+  </div>
+</footer>
+<button class="to-top" type="button" aria-label="ページの先頭へ戻る">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 15l6-6 6 6"/></svg>
+</button>
+<script src="js/main.js?v=1" defer></script>
+<script src="js/motion.js?v=1" defer></script>
+</body>
+</html>
