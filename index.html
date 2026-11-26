@@ -19,8 +19,8 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&family=Noto+Serif+JP:wght@500;600&display=swap">
 <link rel="preload" as="image" type="image/webp" media="(min-width: 601px)" imagesrcset="images/fv-800.webp 800w, images/fv-1440.webp 1440w, images/fv-2880.webp 2880w" imagesizes="100vw">
 <link rel="preload" as="image" type="image/webp" media="(max-width: 600px)" imagesrcset="images/fv-sp-400.webp 400w, images/fv-sp-800.webp 800w" imagesizes="100vw">
-<link rel="stylesheet" href="css/styles.css?v=3">
-<link rel="stylesheet" href="css/motion.css?v=3">
+<link rel="stylesheet" href="css/styles.css?v=4">
+<link rel="stylesheet" href="css/motion.css?v=4">
 </head>
 <body>
 <a class="skip" href="#main">本文へスキップ</a>
@@ -89,7 +89,12 @@
 
 <section class="ensai-sec" aria-labelledby="ensai-title">
   <a class="banner" href="https://yuukigenira-dev.github.io/ensai/" target="_blank" rel="noopener">
-    <img src="images/ensai-scene.webp" width="1278" height="721" alt="" loading="lazy" decoding="async">
+    <picture class="banner__img">
+      <source media="(max-width: 480px)" type="image/webp" srcset="images/utage-banner-sp-400.webp 400w, images/utage-banner-sp-800.webp 800w" sizes="100vw">
+      <source media="(max-width: 480px)" srcset="images/utage-banner-sp-800.jpg" width="800" height="533">
+      <source type="image/webp" srcset="images/utage-banner-800.webp 800w, images/utage-banner-1440.webp 1440w, images/utage-banner-2400.webp 2400w" sizes="100vw">
+      <img src="images/utage-banner-1440.jpg" width="1440" height="480" alt="木のテーブルに並んだ燕彩「宴」シリーズのチタンタンブラー4種" loading="lazy" decoding="async">
+    </picture>
     <div class="banner__body">
       <p class="banner__eyebrow" lang="en">ENSAI TITANIUM</p>
       <h2 class="banner__title" id="ensai-title">毎日、ずっと傍に。</h2>
@@ -141,7 +146,7 @@
 <button class="to-top" type="button" aria-label="ページの先頭へ戻る">
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 15l6-6 6 6"/></svg>
 </button>
-<script src="js/main.js?v=3" defer></script>
-<script src="js/motion.js?v=3" defer></script>
+<script src="js/main.js?v=4" defer></script>
+<script src="js/motion.js?v=4" defer></script>
 </body>
 </html>
