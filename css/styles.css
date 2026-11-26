@@ -56,7 +56,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 /* ---------- ヘッダー ---------- */
 .site-header{position:sticky;top:0;z-index:100;height:var(--hdr);background:rgba(255,255,255,.97);border-bottom:1px solid var(--line)}
 .site-header .wrap{height:100%;display:flex;align-items:center;justify-content:space-between;gap:24px;max-width:none;padding:0 clamp(20px,3.4vw,48px)}
-.brand{display:inline-flex;align-items:center;gap:14px;color:var(--ink);text-decoration:none;min-height:44px}
+.brand{display:inline-flex;align-items:flex-end;gap:14px;color:var(--ink);text-decoration:none;min-height:44px}
 .brand__mark{width:auto;height:40px}
 .brand__name{font-family:var(--serif);font-weight:600;font-size:22px;letter-spacing:.14em;line-height:1}
 .gnav{display:flex;align-items:center;gap:clamp(16px,2.4vw,36px)}
@@ -140,8 +140,9 @@ a.news-item:hover .news-item__title{color:var(--navy);text-decoration:underline;
 /* ---------- フッター ---------- */
 .site-footer{background:var(--navy-dark);color:#e8edf2;font-size:14px;padding:64px 0 28px}
 .footer__grid{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:40px;align-items:start}
-.footer__brand{display:inline-flex;align-items:center;gap:14px;color:#fff;text-decoration:none}
-.footer__brand .brand__mark{height:44px;background:#fff;border-radius:6px;padding:5px 7px;box-sizing:content-box}
+.footer__brand{display:inline-flex;align-items:flex-end;gap:14px;color:#fff;text-decoration:none}
+.footer__brand .brand__mark{height:44px;width:auto}
+.footer__brand picture{display:block;line-height:0}
 .footer__brand .brand__name{font-size:20px}
 .footer address{font-style:normal;margin-top:20px;line-height:2}
 .footer address a{color:#fff}
@@ -346,3 +347,9 @@ a.news-item:hover .news-item__title{color:var(--navy);text-decoration:underline;
 /* 燕彩バナーのロゴ（ユーザーのモックの比率：幅≒バナーの12.5%、左に幅の36%字下げ、下に幅の21%の間隔） */
 .banner__logo{--lw:clamp(64px,12.5vw,180px);display:block;width:var(--lw);margin:0 0 calc(var(--lw)*.21) calc(var(--lw)*.36)}
 .banner .banner__logo img{width:100%;height:auto;object-fit:contain}
+/* 社名のベースライン（漢字の下端）をロゴマークの下端に揃える。--name-drop は文字下の余白（実測で調整） */
+.brand{align-self:center;--name-drop:0px}
+@media (max-width:900px){.brand{--name-drop:1px}}
+.brand__name{display:block;margin-bottom:var(--name-drop,0)}
+.footer__brand{--name-drop:0px}
+.footer__brand .brand__name{margin-bottom:var(--name-drop,0px)}
