@@ -379,3 +379,18 @@ a.news-item:hover .news-item__title{color:var(--navy);text-decoration:underline;
 .lot__note{margin-top:10px!important;font-size:12px;color:var(--muted)}
 @media (max-width:420px){.lot__card{padding:14px 12px}.lot__name{font-size:12px}.lot__value{font-size:19px}}
 @media (max-width:379px){.lot__cards{grid-template-columns:1fr}}
+/* OEM：本文ブロック（見出し〜注記）を写真の上下端に揃える（PC） */
+@media (min-width:901px){
+  #oem .biz{align-items:stretch;padding-bottom:84px}
+  #oem .biz__ph{align-self:end}
+  #oem .biz__body{position:relative;display:flex;flex-direction:column}
+  #oem h2{margin-bottom:16px}
+  #oem .lot{margin-top:auto;padding-top:12px}
+  #oem .lot__label{margin-bottom:6px}
+  #oem .lot__cards{gap:10px}
+  #oem .lot__card{padding:10px 14px;gap:2px}
+  #oem .lot__name{font-size:12px;line-height:1.4}
+  #oem .lot__value{font-size:20px;line-height:1.25}
+  #oem .lot__note{margin-top:6px!important;line-height:1.5}
+  #oem .btn-row{position:absolute;left:0;top:100%;margin-top:32px}
+}
