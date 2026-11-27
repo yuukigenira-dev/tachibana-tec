@@ -61,11 +61,11 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .brand__name{font-family:var(--serif);font-weight:600;font-size:22px;letter-spacing:.14em;line-height:1}
 .gnav{display:flex;align-items:center;gap:clamp(16px,2.4vw,36px)}
 .gnav__list{display:flex;gap:clamp(12px,2.2vw,32px)}
-.gnav__list a{position:relative;display:inline-flex;align-items:center;min-height:44px;color:var(--ink);text-decoration:none;font-size:14px;font-weight:500;letter-spacing:.1em}
+.gnav__list a{position:relative;display:inline-flex;align-items:center;min-height:44px;color:var(--ink);text-decoration:none;font-size:15px;font-weight:500;letter-spacing:.1em}
 .gnav__list a::after{content:"";position:absolute;left:0;right:0;bottom:6px;height:2px;background:var(--orange);transform:scaleX(0);transform-origin:left;transition:transform .3s}
 .gnav__list a:hover::after,.gnav__list a[aria-current="page"]::after{transform:scaleX(1)}
 .gnav__list a[aria-current="page"]{color:var(--navy)}
-.gnav__cta{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:8px 22px;border:1px solid var(--navy);border-radius:999px;color:var(--navy);text-decoration:none;font-size:14px;font-weight:500;letter-spacing:.1em;transition:background-color .25s,color .25s}
+.gnav__cta{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:8px 22px;border:1px solid var(--navy);border-radius:999px;color:var(--navy);text-decoration:none;font-size:15px;font-weight:500;letter-spacing:.1em;transition:background-color .25s,color .25s}
 .gnav__cta:hover,.gnav__cta[aria-current="page"]{background:var(--navy);color:#fff}
 .menu-btn{display:none}
 
