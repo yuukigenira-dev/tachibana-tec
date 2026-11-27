@@ -399,3 +399,5 @@ a.news-item:hover .news-item__title{color:var(--navy);text-decoration:underline;
 .site-footer address a:hover,.site-footer address a:focus-visible{color:#fff;text-decoration-color:#fff;text-decoration-thickness:2px}
 .site-footer address a:focus-visible{outline:2px solid #fff;outline-offset:3px;border-radius:2px}
 .site-footer address{font-style:normal}
+#oem .biz__body > p{text-wrap:pretty}
+@media (min-width:901px){#oem .biz__body > p{font-feature-settings:"palt"}}
