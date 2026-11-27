@@ -360,7 +360,7 @@ a.news-item:hover .news-item__title{color:var(--navy);text-decoration:underline;
 .nw{white-space:nowrap}
 /* 工程写真：右下に大きな白い明朝の番号を重ねる（見本C） */
 .steps--4 .step__ph{position:relative}
-.step__no{position:absolute;right:clamp(12px,1.6vw,22px);bottom:clamp(4px,.8vw,10px);z-index:2;font-family:var(--serif);font-weight:300;font-size:clamp(64px,7vw,104px);line-height:1;letter-spacing:.02em;color:rgba(255,255,255,.78);text-shadow:0 2px 14px rgba(20,28,40,.25);pointer-events:none}
+.step__no{position:absolute;right:clamp(12px,1.6vw,22px);bottom:clamp(4px,.8vw,10px);z-index:2;font-family:var(--serif);font-weight:200;font-size:clamp(64px,7vw,104px);line-height:1;letter-spacing:.02em;color:rgba(255,255,255,.78);text-shadow:0 2px 14px rgba(20,28,40,.25);pointer-events:none}
 .step__ph--shade::after{content:"";position:absolute;inset:0;z-index:1;background:radial-gradient(ellipse 55% 60% at 100% 100%,rgba(28,42,58,.38),rgba(28,42,58,0) 70%);pointer-events:none}
 @media (max-width:767px){.step__no{font-size:clamp(56px,17vw,72px)}}
 /* 写真のワイプ表示に合わせて番号もふわっと出す */
