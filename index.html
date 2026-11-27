@@ -19,8 +19,8 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&family=Noto+Serif+JP:wght@500;600&display=swap">
 <link rel="preload" as="image" type="image/webp" media="(min-width: 601px)" imagesrcset="images/fv-800.webp 800w, images/fv-1440.webp 1440w, images/fv-2880.webp 2880w" imagesizes="100vw">
 <link rel="preload" as="image" type="image/webp" media="(max-width: 600px)" imagesrcset="images/fv-sp-400.webp 400w, images/fv-sp-800.webp 800w" imagesizes="100vw">
-<link rel="stylesheet" href="css/styles.css?v=6">
-<link rel="stylesheet" href="css/motion.css?v=6">
+<link rel="stylesheet" href="css/styles.css?v=7">
+<link rel="stylesheet" href="css/motion.css?v=7">
 </head>
 <body>
 <a class="skip" href="#main">本文へスキップ</a>
@@ -61,12 +61,22 @@
 <section class="sec" aria-labelledby="biz-title">
   <div class="wrap">
     <h2 class="sr-only" id="biz-title">事業内容</h2>
-    <div class="cards">
+    <div class="cards cards--4">
       <a class="card" href="business.html#process">
-        <div class="card__ph"><img src="images/process-1-polish-640.webp" srcset="images/process-1-polish-640.webp 640w, images/process-1-polish-1200.webp 1200w" sizes="(max-width: 767px) 100vw, 400px" width="1200" height="675" alt="旋盤に取り付けたチタンのカップを研磨する様子" loading="lazy" decoding="async"></div>
+        <div class="card__ph"><img src="images/process-1-polish-640.webp" srcset="images/process-1-polish-640.webp 640w, images/process-1-polish-1200.webp 1200w" sizes="(max-width: 767px) 100vw, (max-width: 1100px) 50vw, 300px" width="1200" height="675" alt="旋盤に取り付けたチタンのカップを研磨する様子" loading="lazy" decoding="async"></div>
         <div class="card__body">
           <h3 class="card__title">チタンの一貫加工</h3>
           <p class="card__text">成形、研磨、発色。それぞれの工程で精度を追求し、チタンの美しさと使い心地を整えます。</p>
+        </div>
+      </a>
+      <a class="card" href="business.html#oem">
+        <div class="card__ph"><picture>
+        <source type="image/webp" srcset="images/oem-products-800.webp 800w, images/oem-products-1200.webp 1200w" sizes="(max-width: 767px) 100vw, (max-width: 1100px) 50vw, 300px">
+        <img src="images/oem-products-1200.jpg" width="1200" height="800" alt="工場の作業台に並んだ無地のチタン製メスティン、ケトル、マグカップ、両手鍋" loading="lazy" decoding="async">
+      </picture></div>
+        <div class="card__body">
+          <h3 class="card__title">OEM事業</h3>
+          <p class="card__text">チタン製品のOEMを、試作から量産、名入れ・個装まで一貫してお引き受けします。</p>
         </div>
       </a>
       <a class="card" href="business.html#ensai">
@@ -147,7 +157,7 @@
 <button class="to-top" type="button" aria-label="ページの先頭へ戻る">
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 15l6-6 6 6"/></svg>
 </button>
-<script src="js/main.js?v=6" defer></script>
-<script src="js/motion.js?v=6" defer></script>
+<script src="js/main.js?v=7" defer></script>
+<script src="js/motion.js?v=7" defer></script>
 </body>
 </html>
