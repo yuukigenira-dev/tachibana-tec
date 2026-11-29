@@ -213,9 +213,6 @@ a.news-item:hover .news-item__title{color:var(--navy);text-decoration:underline;
 .map-link{margin-top:6px;font-size:14px}
 
 /* お問い合わせ */
-.contact-mail{display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px;padding:24px clamp(20px,3vw,32px);background:var(--bg-soft);margin:32px 0 56px}
-.contact-mail strong{font-weight:500;color:var(--navy);letter-spacing:.1em}
-.contact-mail a{font-size:18px;font-weight:500}
 .form{display:grid;gap:28px}
 .field{display:grid;gap:10px}
 .field label,.field legend{font-weight:500;letter-spacing:.06em}
